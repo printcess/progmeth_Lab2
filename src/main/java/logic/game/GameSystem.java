@@ -90,4 +90,21 @@ public class GameSystem {
 		
 	}
 
+	public BaseUnit promote(BaseUnit baseUnit, int choice){
+		int col = baseUnit.getColumn();
+		int row = baseUnit.getRow();
+		boolean iswhite = baseUnit.isWhite();
+		String name = baseUnit.getName();
+
+		if(choice == 0){
+			return new MeleeUnit(col, row, iswhite, name);
+		} else if(choice == 1){
+			return new RangeUnit(col, row, iswhite, name);
+		} else if(choice == 2){
+			return new FlyingUnit(col, row, iswhite, name);
+		}
+
+		return baseUnit;
+	}
+
 }

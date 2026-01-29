@@ -1,12 +1,13 @@
 package grader;
 
-import static org.junit.jupiter.api.Assertions.*;
-
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
 import logic.game.GameSystem;
 import logic.unit.BaseUnit;
+import static org.junit.jupiter.api.Assertions.*;
+
+
 
 class GameSystemTest {
 	
@@ -22,7 +23,7 @@ class GameSystemTest {
 	@Test
 	void testPromoteMeleeUnit() {
 		BaseUnit melee = GameSystem.getInstance().promote(w1, 0);
-		
+
 		assertEquals("w1", melee.getName());
 		assertEquals(0, melee.getColumn());
 		assertEquals(0, melee.getRow());
